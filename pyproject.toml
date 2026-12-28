@@ -1,0 +1,21 @@
+[project]
+name = "ai-eng-buildcamp-codespaces"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Massimo Bergi", email = "90566873+bergimax@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "jupyter>=1.1.1",
+    "openai>=3.76.1",
+    "python-dotenv>=1.2.5",
+]
+
+[project.scripts]
+ai-eng-buildcamp-codespaces = "ai_eng_buildcamp_codespaces:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
